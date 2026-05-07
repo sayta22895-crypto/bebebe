@@ -1,0 +1,10 @@
+pyautogui
+pyttsx3
+pynput
+pillow
+pytesseract
+requests
+PySocks>=1.7.1
+edge-tts
+# Подсказка по Ctrl поверх Chrome (macOS, без смены фокуса)
+pyobjc-framework-Cocoa>=10.0; sys_platform == "darwin"
